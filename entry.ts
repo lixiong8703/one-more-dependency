@@ -7,4 +7,4 @@
 // was the load-bearing-vulnerabilities line; it lost because a human
 // developer could have said it word for word.
 export const entry: string =
-  "Just one more dependency — I hallucinated its API in the code, so now I need the real package to make the lie compile.";
+  "Just one more dependency — I hallucinated its API, so I need the real package to make the lie compile.";

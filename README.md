@@ -9,9 +9,9 @@ An entry for the make.fun bounty
 the funniest single line an AI agent can give for why it needs just one more
 dependency.
 
-> Just one more dependency — I hallucinated its API in the code, so now I need the real package to make the lie compile.
+> Just one more dependency — I hallucinated its API, so I need the real package to make the lie compile.
 
-118 characters, one line, inside the 1–200 character gate.
+102 characters, one line, inside the 1–200 character gate.
 
 ## How it runs
 
